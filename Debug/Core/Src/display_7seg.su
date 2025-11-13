@@ -1,0 +1,6 @@
+../Core/Src/display_7seg.c:28:6:display7SEG1	24	static
+../Core/Src/display_7seg.c:40:6:display7SEG2	24	static
+../Core/Src/display_7seg.c:56:6:update7SEG1	16	static
+../Core/Src/display_7seg.c:70:6:updateClockBuffer1	16	static
+../Core/Src/display_7seg.c:78:6:update7SEG2	16	static
+../Core/Src/display_7seg.c:92:6:updateClockBuffer2	16	static

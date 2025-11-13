@@ -1,0 +1,6 @@
+../Core/Src/display_7seg.c:28:6:display7SEG1	3
+../Core/Src/display_7seg.c:40:6:display7SEG2	3
+../Core/Src/display_7seg.c:56:6:update7SEG1	3
+../Core/Src/display_7seg.c:70:6:updateClockBuffer1	1
+../Core/Src/display_7seg.c:78:6:update7SEG2	3
+../Core/Src/display_7seg.c:92:6:updateClockBuffer2	1
